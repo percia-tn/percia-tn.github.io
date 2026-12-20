@@ -1,0 +1,14 @@
+{
+  "name": "PERCIA",
+  "short_name": "PERCIA",
+  "description": "Trouvez les produits des boutiques tunisiennes près de chez vous.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c2410c",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
